@@ -122,7 +122,7 @@ function runCommand(req, res) {
   });
 }
 
-app.get('/user',    getUser);
+app.get('/user',   getUser);
 app.get('/page',    renderPage);
 app.get('/calc',    calculate);
 app.get('/cmd',     runCommand);
